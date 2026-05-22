@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "spawnertracker",
+  "version": "1.0.0",
+  "name": "Spawner ESP",
+  "description": "ESP boxes and tracers for player-placed spawners. No OP required.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main":   ["com.spawnertracker.SpawnerEspMod"],
+    "client": ["com.spawnertracker.client.SpawnerEspClient"]
+  },
+  "mixins": ["spawnertracker.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric-api": "*",
+    "minecraft": "~1.21"
+  }
+}
